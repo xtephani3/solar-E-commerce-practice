@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+ 
+<html>
+<head>
+  <meta http-equiv="CONTENT-TYPE" content="text/html; charset=UTF-8">
+  <title>Practice Html</title>
+  <link rel="stylesheet" href="login.css"/>
+</head>
+<body>
+  <div class="mainContainer">
+  <div class="leftSection">
+    <img
+      id="mountainImage"
+      width="100%"
+      src="https://images.unsplash.com/photo-1554629947-334ff61d85dc?q=80&w=872&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+      alt="mountain image"/>
+    <p id ="imageParagraph">
+      Capturing Moments,<br/>
+      creating memories
+    </p>
+    <button>
+      Back to website →
+    </button>
+  </div>
+  <div class = "rightSection">
+      <h2 id ="createAccount"
+        class ="headingForCreateAccount">
+        Create an Account
+      </h2>
+      <p> Already have an account?
+        <a href="login.html">Log in</a>
+       </p>  
+      <br/>
+      <form>
+        <div class="textBox">
+      <input class="firstName"
+        type = "text"
+        placeholder="  First name"
+        required
+     />
+     <input class="lastName"
+        type = "text"
+        placeholder="  Last name"
+        required
+     />
+        </div>
+        <div class="emailBox">
+      <input class="textInput"
+        type = "email"
+        placeholder="  Email"
+        required
+     />
+        </div>
+        <div class="passwordBox">
+     <input class="textInput"
+        type = "password"
+        placeholder="  Enter your password"
+        required
+     />
+        </div>
+        <div class="checkbox">
+        <input
+        type = "checkbox"/>
+          <label>
+            I agree to the
+            <a href="#">Terms & conditions</a>
+          </label>
+        </div>
+        <button id="createAccountButton">
+          Create account
+        </button>
+        <div class="flexDiv">
+          <div class="line">
+          </div>
+        <span class="loginAlternative">
+          Or register with
+        </span>
+          <div class="line">
+            
+          </div>
+        </div>
+        <div class="loginAlternativeButton">
+        <button>
+          <img
+            width="10%"
+            id="goggleImage"
+            src= "https://img.icons8.com/?size=100&id=17949&format=png&color=000000"
+            alt="Goggle icon"/>
+          Goggle
+          </button>
+         <button>
+          <img
+            width="10%"
+            id="AppleImage"
+            src= " https://img.icons8.com/?size=100&id=95294&format=png&color=000000"
+            alt="Apple icon"/>
+          Apple
+          </button>
+        </div>
+        
+      </form>
+  </div>
+   </div>
+</body>
+</html>

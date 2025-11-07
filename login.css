@@ -1,0 +1,141 @@
+body{
+  display: flex;
+  margin: 0;
+}
+.mainContainer{
+  display: flex;
+  width: 100%;
+  
+}
+.leftSection{
+  width:50%;
+  background: #2e2535;
+  position:relative;
+  
+  
+}
+.rightSection{
+  display: flex;
+  flex-direction: column;
+  width:50%;
+  background: #2e2535;
+  height: 100%;
+  padding-left: 80px;
+  padding-right: 80px;
+}
+ 
+#mountainImage{
+  margin-left: 8px;
+  height: 100%;
+}
+#imageParagraph{
+  color:white;
+  position:absolute;
+  top:400px;
+  left:25%;
+  font-size: 30px;
+  
+}
+ 
+input{
+  margin-bottom:2%;
+  padding:1%;
+  border-radius: 5px;
+  background:#3D3447;
+  border-style:none;
+  height: 20px;
+  
+}
+.textBox{
+  display: flex;
+  width:100%;
+}
+.firstName{
+  width:50%;
+  margin-right: 7px;
+}
+.lastName{
+  width:50%;
+}
+#createAccountButton{
+  background: #6a4c9d;
+}
+ 
+h2{
+  color:white;
+  font-size: 40px;
+  margin-top:40px;
+  margin-bottom: 0;
+}
+ 
+.rightSection p{
+  color:#fef9f3;
+  margin-top:10px;
+  font-size: 13px;
+  margin-bottom: 10px;
+}
+.leftSection button{
+  position:absolute;
+  top: 3px;
+  right: 0;
+  border-radius: 25px;
+  color:white;
+  border-style:none;
+  background:rgba(255,255,255,0.2);
+}
+#createAccountButton{
+  margin-top:20px;
+  color:white;
+  background:#6a4c9d;
+  width:100%;
+  height:30px;
+  border-radius:5px;
+  border-style:none;
+  margin-bottom: 20px;
+}
+.checkbox label{
+  color:white;
+  font-size:10px;
+}
+.textInput{
+  width:100%;
+}
+a{
+  color:#746c7e;
+}
+.loginAlternative{
+  color:#fef9f3;
+  align-items: center;
+  white-space: nowrap;
+  padding-inline:7px;
+}
+.flexDiv{
+  display: flex;
+  width:100%;
+  justify-content:center;
+}
+.line{
+  border-bottom:2px solid #fef9f3;
+  width:100%;
+}
+.loginAlternativeButton{
+  display: flex;
+  width:100%;
+}
+ 
+.loginAlternativeButton button{
+  background: transparent;
+  border: 1px solid #ede9fe;
+  color:white;
+  height: 40px;
+  border-radius: 5px;
+  margin-right: 8px;
+  margin-top: 20px;
+  width:50%;
+  
+}
+ 
+input[type="checkbox"]{
+  accent-color:white;
+}
+ 

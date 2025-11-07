@@ -1,0 +1,56 @@
+
+/* Universal selector to target all elements */
+* {
+  margin: 0; /* Removes default outer spacing */
+  padding: 0; /* Removes default inner spacing */
+  box-sizing: border-box; /* Ensures padding and border are included in element's total width and height */
+}
+
+/* Optional: Resetting common element styles */
+a {
+  text-decoration: none; /* Removes default underlines from links */
+  color: inherit; /* Inherits color from parent, preventing default blue link color */
+}
+
+ul, ol {
+  list-style: none; /* Removes default bullet points or numbers from lists */
+}
+
+img, picture, svg, video, canvas {
+  max-width: 100%; /* Makes images and other media responsive */
+  height: auto; /* Maintains aspect ratio when scaling */
+  display: block; /* Prevents unwanted space below inline images */
+}
+
+/* Optional: Ensure form elements inherit font styles*/ 
+input, button, textarea, select {
+  font: inherit;
+}
+
+:root{
+  font-size: 10px;
+  --border-radius:0.8rem;
+  --black:#010101;
+  --gray:#f2f4f4;
+  --green:#00d47e;
+  --white:#ffffff;
+  --footer-highlight:#6b7117;
+  --other-sections-hightlight:#818a93;
+  --hero-paragraph-color:#b8b8b8;
+  --text-black:#131313;
+  --footer-highlight:#535759;
+
+}
+
+@media(max-width: 768px){
+    :root{
+      font-size: 8px;
+    }
+}
+
+@media(max-width: 480px){
+    :root{
+      font-size: 6px;
+    }
+}
+
